@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <h2>Admin</h2>
+        <nav>
+            <a class="nav-home">Home</a>
+            <a class="nav-users">Users</a>
+            <a class="nav-reports">Reports</a>
+            <a class="nav-settings">Settings</a>
+        </nav>
+    </aside>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Dashboard</h1>
+        <button onclick="toggleTheme()">Toggle Theme</button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content">
+        <div class="card">
+            <h3>Total Users</h3>
+            <p>1,250</p>
+        </div>
+        <div class="card">
+            <h3>Active Sessions</h3>
+            <p>320</p>
+        </div>
+        <div class="card">
+            <h3>Monthly Revenue</h3>
+            <p>₹ 85,000</p>
+        </div>
+        <div class="card">
+            <h3>Pending Reports</h3>
+            <p>18</p>
+        </div>
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
